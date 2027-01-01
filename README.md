@@ -22,3 +22,7 @@ claude
 - **Mother-root:** tapas (Sanskrit तपस् — heat, fire, self-discipline)
 - **Siblings (aligned-sacrifice register):** qorbme (outward approach), hotepme (peace), danaqing (gift)
 - **Kin (it must not be confused with):** ihsanme (total-faculty-deployment)
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
